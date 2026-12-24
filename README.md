@@ -1,5 +1,5 @@
 # Pramod Almel — Portfolio
-
+Public profile : https://pramodalmel.github.io/
 Responsive static portfolio built with HTML, CSS and JavaScript.
 
 ## Run locally
